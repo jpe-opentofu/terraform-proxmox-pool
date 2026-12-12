@@ -12,9 +12,3 @@ variable "pools" {
     error_message = "Pool IDs must be 1-64 characters, start with a letter or digit, and contain only letters, digits, hyphens, and underscores."
   }
 }
-
-variable "environment" {
-  description = "Environment name for resource tagging"
-  type        = string
-  default     = "homelab"
-}

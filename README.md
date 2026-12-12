@@ -9,7 +9,6 @@ input using the `bpg/proxmox` provider, and exports pool IDs and comments.
 module "pools" {
   source = "git::https://github.com/jpe-opentofu/terraform-proxmox-pool.git?ref=v0"
 
-  environment = "example"
   pools = {
     web = {}
     db  = { comment = "Database workloads" }
@@ -24,7 +23,6 @@ module "pools" {
   source  = "jpe-opentofu/proxmox-pool/proxmox"
   version = "0.1.0"
 
-  environment = "example"
   pools = {
     web = {}
     db  = { comment = "Database workloads" }
@@ -60,7 +58,6 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 | ---- | ----------- | ---- | ------- | :------: |
-| environment | Environment name for resource tagging | `string` | `"homelab"` | no |
 | pools | Map of resource pools to create | ```map(object({ comment = optional(string, "Terraform managed pool") }))``` | `{}` | no |
 
 ## Outputs

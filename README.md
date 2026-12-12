@@ -1,5 +1,10 @@
 # Proxmox Resource Pool Module
 
+> [!WARNING]
+> Deprecated. This module wraps a single resource type, `proxmox_virtual_environment_pool`. Declare that resource directly in
+> your configuration instead, with a `moved` block from this module's address to keep state. See
+> [When to write a module](https://developer.hashicorp.com/terraform/language/modules/develop).
+
 This module creates one Proxmox VE resource pool per key in the `pools`
 input using the `bpg/proxmox` provider, and exports pool IDs and comments.
 
